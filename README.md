@@ -1,6 +1,7 @@
 <div align="center" dir="auto">
 <p dir="auto">‎<br>
   <br> $\color{#7f345b}{\textsf{DREW}} IRL
+  $\color{#ffb0b6}{\textsf{‿̩͙‿}}
   <br>
 ‎<br> rmking ok...?
   <br>  <a href="https://x.com/yuioguraz" target="_blank">twitter</a> ` <a href="https://xianroong.carrd.co" target="_blank">carrd</a>
