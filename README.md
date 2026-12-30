@@ -5,4 +5,4 @@
 <br> <img width="336" height="540" alt="Без названия53_20261230130117" src="https://github.com/user-attachments/assets/95dfc677-3727-425c-a5fe-01c4575298f2" />
 <br> ㅤ⠀ $\color{#e1c79d}{\textsf{◟ }}$ $\color{#415518}{\textsf{㈽}}$ $\color{#bd1206}{\textsf{♡}}$ $\color{#e1c79d}{\textsf{ ◝}}$
 <br>
-ㅤ ㅤ <a href="https://x.com/yuioguraz" rel="nofollow"><img width="180" height="180" alt="Без названия51_20261230111740" src="https://github.com/user-attachments/assets/d958a232-c504-4c82-adf1-fce7432e90ca" /></a><a href="https://lovedbysnow.carrd.co" rel="nofollow"><img width="180" height="180" alt="Без названия51_20261230112002" src="https://github.com/user-attachments/assets/39058e0b-96ca-4e05-93bb-0926b6c98eb1" /></a>
+ㅤㅤ <a href="https://x.com/yuioguraz" rel="nofollow"><img width="180" height="180" alt="Без названия51_20261230111740" src="https://github.com/user-attachments/assets/d958a232-c504-4c82-adf1-fce7432e90ca" /></a><a href="https://lovedbysnow.carrd.co" rel="nofollow"><img width="180" height="180" alt="Без названия51_20261230112002" src="https://github.com/user-attachments/assets/39058e0b-96ca-4e05-93bb-0926b6c98eb1" /></a>
