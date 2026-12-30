@@ -1,1 +1,1 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=&weight=200&duration=5599&pause=20&color=B91006&center=true&multiline=true&width=535&height=60&lines=But+you+should+know+that+I+died+slow;Running+through+the+halls+of+your+haunted+home" alt="Typing SVG" /></a>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Zeyada&weight=200&duration=5599&pause=20&color=B91006&center=true&multiline=true&width=535&height=60&lines=But+you+should+know+that+I+died+slow;Running+through+the+halls+of+your+haunted+home)](https://git.io/typing-svg)
