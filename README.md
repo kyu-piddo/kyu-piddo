@@ -1,10 +1,5 @@
 <div align="center" dir="auto">
 <p dir="auto">‎<br>
-<br>
-
-  ![Github Views](https://views.igorkowalczyk.dev/api/badge/rottencupid?style=flat&label=gifts&color=415518&labelColor=bd1206&format=short)
-<br>
-
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&size=31&duration=5569&pause=9&color=B91006&center=true&multiline=true&repeat=false&width=535&height=89&lines=but+you+should+know+that+I+died+slow;running+through+the+halls+of+your+haunted+home" alt="Typing SVG" /></a>
 <br> $\color{#e1c79d}{\textsf{⋆⁺₊❅.☃︎⋆⁺₊❅.}}$
 <br> <img width="336" height="540" alt="Без названия53_20261230130117" src="https://github.com/user-attachments/assets/95dfc677-3727-425c-a5fe-01c4575298f2" />
@@ -15,7 +10,8 @@
 <br> ㅤㅤ<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&size=31&duration=5569&pause=9&color=B91006&center=true&multiline=true&repeat=false&width=535&height=89&lines=and+the+toughest+part+is+that+we+both+know;what+happened+to+you%2C+why+you're+out+on+your+own" alt="Typing SVG" /></a>
 <br> ㅤㅤ<img width="136" height="136" alt="Без названия52_20261230140006" src="https://github.com/user-attachments/assets/e54b316c-d165-4a42-b13e-071d75e5aa7b" />
 <br>
-<br>
+
+   ![Github Views](https://views.igorkowalczyk.dev/api/badge/rottencupid?style=flat&label=gifts&color=415518&labelColor=bd1206&format=short)
 <br>
 <br>
 <br>
