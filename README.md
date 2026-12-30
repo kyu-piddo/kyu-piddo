@@ -11,7 +11,7 @@
 <br> ㅤㅤ<img width="136" height="136" alt="Без названия52_20261230140006" src="https://github.com/user-attachments/assets/e54b316c-d165-4a42-b13e-071d75e5aa7b" />
 <br>
 
-   ![Github Views](https://views.igorkowalczyk.dev/api/badge/rottencupid?style=flat&label=gifts&color=415518&labelColor=bd1206&format=short)
+ ㅤㅤ![Github Views](https://views.igorkowalczyk.dev/api/badge/rottencupid?style=flat&label=gifts&color=415518&labelColor=bd1206&format=short)
 <br>
 <br>
 <br>
