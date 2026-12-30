@@ -12,4 +12,4 @@
 
   ﹙ ♡ ﹚
 
-$\color{#e1c79d}{\textsf{(}}$ $\color{#415518}{\textsf{ㅤ✿.}}$ $\color{#bd1206}{\textsf{ㅤ楼}}$ $\color{#e1c79d}{\textsf{ㅤ)}}$
+$\color{#e1c79d}{\textsf{【ㅤ}}$ $\color{#415518}{\textsf{✿.}}$ $\color{#bd1206}{\textsf{ㅤ楼}}$ $\color{#e1c79d}{\textsf{ㅤ】}}$
