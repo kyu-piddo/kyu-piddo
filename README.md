@@ -10,4 +10,4 @@
 <br>  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&size=31&duration=5569&pause=9&color=B91006&center=true&multiline=true&repeat=false&width=535&height=89&lines=and+the+toughest+part+is+that+we+both+know;what+happened+to+you%2C+why+you're+out+on+your+own" alt="Typing SVG" /></a>
 
   ﹙ ♡ ﹚
-<img width="180" height="82" alt="Без названия54_20261230134754" src="https://github.com/user-attachments/assets/6de28954-8245-4e4a-a0f3-320a7da20035" />
+<img width="180" height="88" alt="Без названия54_20261230134754" src="https://github.com/user-attachments/assets/6de28954-8245-4e4a-a0f3-320a7da20035" />
