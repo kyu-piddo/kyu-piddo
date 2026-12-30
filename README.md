@@ -8,7 +8,7 @@
 ㅤㅤ <a href="https://x.com/yuioguraz" rel="nofollow"><img width="180" height="87" alt="Без названия55_20261230134838" src="https://github.com/user-attachments/assets/dd51060e-9be9-4ed7-a37d-b8588d29eeb7" /></a><a href="https://lovedbysnow.carrd.co" rel="nofollow"><img width="180" height="88" alt="Без названия54_20261230134754" src="https://github.com/user-attachments/assets/6de28954-8245-4e4a-a0f3-320a7da20035" /></a>
 <br> ㅤㅤ(ㅤ✿.ㅤ楼ㅤ)
 <br>  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&size=31&duration=5569&pause=9&color=B91006&center=true&multiline=true&repeat=false&width=535&height=89&lines=and+the+toughest+part+is+that+we+both+know;what+happened+to+you%2C+why+you're+out+on+your+own" alt="Typing SVG" /></a>
-<br> ㅤㅤ<img width="736" height="736" alt="Без названия52" src="https://github.com/user-attachments/assets/141b527c-a748-4cf2-9551-e24fad694cfc" />
+<br> ㅤㅤ<img width="136" height="136" alt="Без названия52" src="https://github.com/user-attachments/assets/141b527c-a748-4cf2-9551-e24fad694cfc" />
 
   ﹙ ♡ ﹚
 
