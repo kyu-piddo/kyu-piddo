@@ -1,5 +1,6 @@
 <div align="center" dir="auto">
 <p dir="auto">‎<br>
+<br>
 
   ![Github Views](https://views.igorkowalczyk.dev/api/badge/rottencupid?style=flat&label=gifts&color=a30808&labelColor=5a8c1a&format=short)
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&size=31&duration=5569&pause=9&color=B91006&center=true&multiline=true&repeat=false&width=535&height=89&lines=but+you+should+know+that+I+died+slow;running+through+the+halls+of+your+haunted+home" alt="Typing SVG" /></a>
