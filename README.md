@@ -4,3 +4,4 @@
 <br> $\color{#e1c79d}{\textsf{⋆⁺₊❅.☃︎⋆⁺₊❅.}}$
 <br> <img width="336" height="540" alt="Без названия53_20261230130117" src="https://github.com/user-attachments/assets/95dfc677-3727-425c-a5fe-01c4575298f2" />
 <br> ㅤ⠀ ◟⠀㈽ ♡⠀◝⠀
+$\color{#e1c79d}{\textsf{◟}}$ $\color{#415518}{\textsf{㈽}}$ $\color{#bd1206}{\textsf{♡}}$ $\color{#e1c79d}{\textsf{◝}}$
