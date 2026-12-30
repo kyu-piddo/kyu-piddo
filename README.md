@@ -4,3 +4,5 @@
 <br> $\color{#e1c79d}{\textsf{⋆⁺₊❅.☃︎⋆⁺₊❅.}}$
 <br> <img width="336" height="540" alt="Без названия53_20261230130117" src="https://github.com/user-attachments/assets/95dfc677-3727-425c-a5fe-01c4575298f2" />
 <br> ㅤ⠀ $\color{#e1c79d}{\textsf{◟ }}$ $\color{#415518}{\textsf{㈽}}$ $\color{#bd1206}{\textsf{♡}}$ $\color{#e1c79d}{\textsf{ ◝}}$
+<br>
+  <a href="https://x.com/yuioguraz" rel="nofollow"><img width="136" height="136" alt="Без названия28_20261108132300" src="https://github.com/user-attachments/assets/77e22633-0da6-4601-962b-f19ca940ab85" /></a><a href="https://lovedbysnow.carrd.co" rel="nofollow"><img width="780" height="780" alt="Без названия51_20261230112002" src="https://github.com/user-attachments/assets/39058e0b-96ca-4e05-93bb-0926b6c98eb1" /></a>
