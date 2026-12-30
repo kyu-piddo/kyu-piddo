@@ -7,6 +7,7 @@
 <br>
 ㅤㅤ <a href="https://x.com/yuioguraz" rel="nofollow"><img width="180" height="180" alt="Без названия51_20261230111740" src="https://github.com/user-attachments/assets/d958a232-c504-4c82-adf1-fce7432e90ca" /></a><a href="https://lovedbysnow.carrd.co" rel="nofollow"><img width="180" height="180" alt="Без названия51_20261230112002" src="https://github.com/user-attachments/assets/39058e0b-96ca-4e05-93bb-0926b6c98eb1" /></a>
 <br> (   人行道    ·    ✿,  )
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&size=31&duration=5569&pause=9&color=B91006&center=true&multiline=true&repeat=false&width=535&height=89&lines=and+the+toughest+part+is+that+we+both+know;what+happened+to+you%2C+why+you're+out+on+your+own" alt="Typing SVG" /></a>
+<br>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&size=31&duration=5569&pause=9&color=B91006&center=true&multiline=true&repeat=false&width=535&height=89&lines=and+the+toughest+part+is+that+we+both+know;what+happened+to+you%2C+why+you're+out+on+your+own" alt="Typing SVG" /></a>
 
   ﹙ ♡ ﹚
